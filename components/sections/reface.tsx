@@ -23,10 +23,10 @@ export function Reface() {
         </div>
 
         <dl className="details">
-          {reface.steps.map((step) => (
-            <div key={step.title}>
-              <dt>{step.title}</dt>
-              <dd>{step.body}</dd>
+          {reface.points.map((point) => (
+            <div key={point.title}>
+              <dt>{point.title}</dt>
+              <dd>{point.body}</dd>
             </div>
           ))}
         </dl>

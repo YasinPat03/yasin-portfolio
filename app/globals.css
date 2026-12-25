@@ -188,8 +188,7 @@
     padding-block: 0.5rem;
   }
 
-  .nav a:hover,
-  .credits a:hover {
+  .nav a:hover {
     text-decoration: underline;
     text-underline-offset: 0.25em;
   }
@@ -768,19 +767,6 @@
 
   .email:hover {
     text-decoration-thickness: 4px;
-  }
-
-  .credits {
-    margin-top: clamp(4rem, 9vw, 7rem);
-    color: var(--quiet);
-    font-size: 1rem;
-  }
-
-  .credits a {
-    color: var(--ink);
-    text-decoration: underline;
-    text-decoration-color: var(--line);
-    text-underline-offset: 0.25em;
   }
 
   @media (prefers-reduced-motion: reduce) {

@@ -29,14 +29,6 @@ export function Contact() {
           Download CV
         </LinkButton>
       </div>
-      <p className="credits">
-        Stickers from <a href="https://trazo.akoder.xyz">Trazo</a> and{" "}
-        <a href="https://winkfold.akoder.xyz">Winkfold</a>. Icons from{" "}
-        <a href="https://icons.kubai.design">Kubai</a>,{" "}
-        <a href="https://vadivam.praveenjuge.com">Vadivam</a> and{" "}
-        <a href="https://runeicons.com">Rune</a>. Background from{" "}
-        <a href="https://reactbits.dev">React Bits</a>.
-      </p>
     </footer>
   );
 }
