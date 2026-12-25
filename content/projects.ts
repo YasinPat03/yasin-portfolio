@@ -4,6 +4,8 @@ export type Project = {
   stack: string[];
   summary: string;
   href?: string;
+  /** Files in public/stickers, without the extension. */
+  stickers: string[];
 };
 
 export const projects: Project[] = [
@@ -12,20 +14,30 @@ export const projects: Project[] = [
     date: "Nov. 2025",
     stack: ["React Native", "TypeScript", "Supabase", "Python", "Riot Games API"],
     summary:
-      "Cross-platform mobile app for League of Legends stat comparison. BFS-based Python pipeline discovered 100K+ players across regions; custom impact-score ranking algorithm and database schema for auth, profiles, and match history.",
+      "A mobile app for comparing your League of Legends stats. A Python crawler walks outward from one player to the next and has found over 100,000 of them across regions. I wrote the impact score that ranks them, and the database behind accounts, profiles and match history.",
+    stickers: ["trophy"],
   },
   {
-    title: "ML Facial Expression Recognition",
+    title: "Facial expression recognition",
     date: "Oct. 2025",
     stack: ["Python", "TensorFlow", "NumPy", "Pandas"],
     summary:
-      "CNN-based facial expression recognition system trained on grayscale 48×48 images. Reached 80% accuracy through hyperparameter, batch size, and architecture tuning; automated inference and CSV export.",
+      "A convolutional network that reads the expression on a face from a 48 by 48 pixel grayscale image. Tuning the hyperparameters, batch size and architecture got it to 80% accuracy.",
+    stickers: [
+      "doodles-beaming",
+      "doodles-frowning",
+      "doodles-side-eye",
+      "doodles-grimacing",
+      "doodles-laughing-tear",
+    ],
   },
   {
     title: "Roast-Me!",
     date: "Feb. 2025",
-    stack: ["HTML", "CSS", "JavaScript", "Python", "OpenCV", "Dlib"],
+    stack: ["Python", "OpenCV", "Dlib", "JavaScript", "HTML", "CSS"],
     summary:
-      "AI-powered web app delivering real-time personalized responses via computer vision and generative AI. OpenCV + Dlib facial-landmark pipeline feeds OpenAI prompts and ElevenLabs voice synthesis end-to-end in under 3 seconds.",
+      "A web app that looks at you through your webcam and roasts you out loud. OpenCV and Dlib pick out your facial landmarks, OpenAI writes the joke and ElevenLabs says it, all in under three seconds.",
+    href: "https://github.com/YasinPat03/Roast-Me",
+    stickers: ["microphone", "blots-yikes"],
   },
 ];

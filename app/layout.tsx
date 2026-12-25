@@ -1,43 +1,34 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { IBM_Plex_Sans } from "next/font/google";
 import "./globals.css";
 import { profile } from "@/content/profile";
+import { replayScript } from "@/lib/looks";
 import { Analytics } from "@vercel/analytics/next";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const plexSans = IBM_Plex_Sans({
+  variable: "--font-plex-sans",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: ["400", "500", "600"],
 });
 
 const siteUrl = "https://yasinpatel.dev";
 
+const title = "Yasin Patel, computer science student in Montréal";
+const description =
+  "Yasin Patel studies computer science at Université de Montréal and builds web apps, browser extensions and machine learning projects, including ReFace and SkinFast.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: {
-    default: "Yasin Patel — Computer Science @ Université de Montréal",
-    template: "%s · Yasin Patel",
-  },
-  description:
-    "Yasin Patel — Computer Science student at Université de Montréal. Building full-stack web apps, ML systems, and developer tools.",
+  title: { default: title, template: "%s | Yasin Patel" },
+  description,
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Yasin Patel — Computer Science @ Université de Montréal",
-    description:
-      "Full-stack web apps, ML systems, and developer tools. Centerpiece: SkinFast — a CS2 skin pricing and tradeup optimization tool.",
+    title,
+    description,
     siteName: "Yasin Patel",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Yasin Patel",
-    description:
-      "Full-stack web apps, ML systems, and developer tools. Centerpiece: SkinFast.",
-  },
+  twitter: { card: "summary_large_image", title, description },
   robots: { index: true, follow: true },
 };
 
@@ -63,10 +54,11 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`dark ${geistSans.variable} ${geistMono.variable}`}
+      className={plexSans.variable}
       suppressHydrationWarning
     >
-      <body className="min-h-screen bg-background text-foreground antialiased font-sans">
+      <body>
+        <script dangerouslySetInnerHTML={{ __html: replayScript }} />
         {children}
         <Analytics />
         <script

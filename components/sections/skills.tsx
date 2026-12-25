@@ -1,26 +1,22 @@
-import { Badge } from "@/components/ui/badge";
-import { Section } from "@/components/section";
+import { Sticker } from "@/components/sticker";
 import { skills } from "@/content/skills";
 
 export function Skills() {
   return (
-    <Section id="skills" eyebrow="04" title="Technical Skills">
-      <dl className="flex flex-col gap-6">
+    <section id="skills" className="section wrap split">
+      <div className="split-title">
+        <h2>Skills</h2>
+        <Sticker name="headphones" size={104} rotate={-8} />
+        <Sticker name="potted-cactus" size={92} rotate={6} extra />
+      </div>
+      <dl className="facts">
         {skills.map((group) => (
-          <div key={group.label} className="grid grid-cols-1 gap-2 md:grid-cols-[180px_1fr] md:gap-6">
-            <dt className="font-mono text-xs uppercase tracking-widest text-muted-foreground pt-1">
-              {group.label}
-            </dt>
-            <dd className="flex flex-wrap gap-2">
-              {group.items.map((item) => (
-                <Badge key={item} variant="secondary" className="font-mono">
-                  {item}
-                </Badge>
-              ))}
-            </dd>
+          <div key={group.label}>
+            <dt>{group.label}</dt>
+            <dd>{group.items.join(", ")}</dd>
           </div>
         ))}
       </dl>
-    </Section>
+    </section>
   );
 }

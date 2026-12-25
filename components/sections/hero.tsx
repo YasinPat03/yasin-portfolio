@@ -1,69 +1,43 @@
-"use client";
-
-import * as React from "react";
-import Link from "next/link";
-import { motion, useReducedMotion } from "framer-motion";
-import { Mail, Download } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { GithubIcon, LinkedinIcon } from "@/components/icons";
+import { LinkButton } from "@/components/link-button";
+import { RefacePanel } from "@/components/reface-panel";
+import { Sticker } from "@/components/sticker";
 import { profile } from "@/content/profile";
 
 export function Hero() {
-  const reduceMotion = useReducedMotion();
-  const initial = reduceMotion ? false : { opacity: 0, y: 8 };
-  const animate = reduceMotion ? undefined : { opacity: 1, y: 0 };
-
   return (
-    <section id="hero" className="scroll-mt-24 pt-20 pb-16 md:pt-32 md:pb-24">
-      <motion.div
-        initial={initial}
-        animate={animate}
-        transition={{ duration: 0.5, ease: "easeOut" }}
-      >
-        <h1 className="text-5xl md:text-7xl font-semibold tracking-tight">
-          {profile.name}
-        </h1>
-        <p className="mt-4 font-mono text-sm md:text-base text-muted-foreground">
-          {profile.tagline}
-        </p>
-        <p className="mt-6 max-w-xl text-base md:text-lg text-foreground/90 leading-relaxed">
-          {profile.bio}
-        </p>
+    <header id="hero" className="hero wrap">
+      <div className="hero-name">
+        <h1>{profile.name}</h1>
+        <Sticker name="bobble-hat" size={104} rotate={-14} className="hero-hat" />
+        <Sticker name="blue-crayon" size={92} rotate={12} className="hero-crayon" />
+      </div>
 
-        <div className="mt-8 flex flex-wrap items-center gap-3">
-          <Link
-            href={profile.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-border text-muted-foreground transition-colors hover:text-primary hover:border-primary/40"
-          >
-            <GithubIcon className="size-4" />
-          </Link>
-          <Link
-            href={profile.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-border text-muted-foreground transition-colors hover:text-primary hover:border-primary/40"
-          >
-            <LinkedinIcon className="size-4" />
-          </Link>
-          <Link
-            href={`mailto:${profile.email}`}
-            aria-label="Email"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-border text-muted-foreground transition-colors hover:text-primary hover:border-primary/40"
-          >
-            <Mail className="size-4" />
-          </Link>
-          <Button asChild variant="outline" size="lg" className="ml-1">
-            <a href={profile.cvPath} download>
-              <Download className="size-4" />
+      <div className="hero-body">
+        <div>
+          <p className="lede">{profile.bio}</p>
+          <div className="actions">
+            <LinkButton icon="mail" primary href={`mailto:${profile.email}`}>
+              Email me
+            </LinkButton>
+            <LinkButton icon="download" href={profile.cvPath} download>
               Download CV
-            </a>
-          </Button>
+            </LinkButton>
+            <LinkButton icon="github" href={profile.github}>
+              GitHub
+            </LinkButton>
+            <LinkButton icon="linkedin" href={profile.linkedin}>
+              LinkedIn
+            </LinkButton>
+          </div>
+          <div className="hero-cluster">
+            <Sticker name="crt-monitor" size={132} rotate={-6} />
+            <Sticker name="hot-cocoa" size={92} rotate={8} />
+            <Sticker name="sleepy-fox" size={112} rotate={-3} extra />
+            <Sticker name="sun-burst" size={84} rotate={10} extra />
+          </div>
         </div>
-      </motion.div>
-    </section>
+        <RefacePanel />
+      </div>
+    </header>
   );
 }

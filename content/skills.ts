@@ -9,7 +9,7 @@ export const skills: SkillGroup[] = [
     items: ["JavaScript", "TypeScript", "Python", "Java", "SQL", "HTML/CSS"],
   },
   {
-    label: "Frameworks and Libraries",
+    label: "Frameworks and libraries",
     items: [
       "React",
       "Next.js",
@@ -21,6 +21,7 @@ export const skills: SkillGroup[] = [
       "Pandas",
       "OpenCV",
       "Dlib",
+      "Zod",
     ],
   },
   {
@@ -28,17 +29,17 @@ export const skills: SkillGroup[] = [
     items: ["PostgreSQL", "MySQL", "SQLite", "Supabase"],
   },
   {
-    label: "Developer Tools",
-    items: ["Git", "GitHub", "Docker", "VS Code", "npm"],
+    label: "Tools",
+    items: ["Git", "GitHub", "Docker", "VS Code", "npm", "Playwright"],
   },
   {
     label: "Concepts",
     items: [
       "REST APIs",
-      "Object-Oriented Programming",
-      "Data Structures",
+      "Object-oriented programming",
+      "Data structures",
       "Algorithms",
-      "Web Scraping",
+      "Web scraping",
       "Agile",
     ],
   },
