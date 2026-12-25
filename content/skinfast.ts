@@ -3,8 +3,8 @@ export const skinfast = {
   date: "May 2026",
   githubUrl: "https://github.com/YasinPat03/SkinFast",
   liveUrl: "https://skinfast.app",
-  poster: "/skinfast/poster.png",
-  video: "/skinfast/preview.mp4",
+  poster: "/skinfast/poster-dec-2026.png",
+  video: "/skinfast/demo-dec-2026.mp4",
   intro:
     "Live prices for Counter-Strike 2 skins, and a calculator that finds the cheapest way to trade up to the one you want.",
   stack: [
