@@ -4,8 +4,8 @@ import { projects } from "@/content/projects";
 
 export function MoreProjects() {
   return (
-    <section id="more-projects" className="section wrap">
-      <h2>Before those</h2>
+    <section id="more-projects" className="project project-next wrap">
+      <h3 className="project-title">Earlier projects</h3>
       <ul className="projects">
         {projects.map((project) => (
           <li key={project.title}>
@@ -21,7 +21,7 @@ export function MoreProjects() {
             </div>
             <div>
               <div className="title-row">
-                <h3>{project.title}</h3>
+                <h4>{project.title}</h4>
                 <p className="date">{project.date}</p>
               </div>
               <p>{project.summary}</p>

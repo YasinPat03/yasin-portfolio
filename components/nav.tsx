@@ -1,9 +1,9 @@
 import { profile } from "@/content/profile";
 
 const links = [
-  { href: "#reface", label: "Projects" },
-  { href: "#skills", label: "Skills" },
   { href: "#education", label: "Education" },
+  { href: "#projects", label: "Projects" },
+  { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Contact" },
 ];
 

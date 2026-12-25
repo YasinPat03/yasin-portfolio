@@ -8,10 +8,10 @@ const SHOT_ALT =
 
 export function Reface() {
   return (
-    <section id="reface" className="section wrap reface">
+    <section id="reface" className="project wrap reface">
       <div className="reface-copy">
         <div className="title-row">
-          <h2>{reface.title}</h2>
+          <h3 className="project-title">{reface.title}</h3>
           <p className="date">{reface.date}</p>
         </div>
         <p className="lede">{reface.intro}</p>

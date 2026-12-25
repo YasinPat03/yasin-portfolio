@@ -118,18 +118,20 @@
 
   h1,
   h2,
-  h3 {
+  h3,
+  h4 {
     font-weight: 600;
     line-height: 1.05;
     text-wrap: balance;
   }
 
   h2 {
-    font-size: clamp(2.5rem, 6vw, 4.25rem);
+    font-size: clamp(2.75rem, 6vw, 4rem);
     letter-spacing: -0.045em;
   }
 
-  h3 {
+  h3,
+  h4 {
     font-size: 1.5rem;
     letter-spacing: -0.02em;
   }
@@ -560,6 +562,19 @@
   }
 
   /* Projects */
+  .project {
+    padding-top: 2.5rem;
+  }
+
+  .project-next {
+    padding-top: clamp(4.5rem, 8vw, 6.5rem);
+  }
+
+  .project-title {
+    font-size: clamp(1.9rem, 4vw, 2.5rem);
+    letter-spacing: -0.035em;
+  }
+
   .reface {
     display: grid;
     gap: 5rem 4rem;
@@ -699,7 +714,7 @@
     .projects li,
     .split {
       display: grid;
-      grid-template-columns: 17rem 1fr;
+      grid-template-columns: 19rem 1fr;
       gap: 4rem;
     }
 
@@ -720,7 +735,6 @@
 
   .split-title h2 {
     flex-basis: 100%;
-    font-size: clamp(2.25rem, 4vw, 3rem);
   }
 
   .facts {
@@ -736,11 +750,6 @@
   /* Contact */
   .contact {
     padding-bottom: 3rem;
-  }
-
-  .contact h2 {
-    font-size: clamp(3.5rem, 11vw, 8rem);
-    letter-spacing: -0.06em;
   }
 
   .contact-stickers {

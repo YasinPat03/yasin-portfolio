@@ -15,11 +15,16 @@ export default function Home() {
       <Nav />
       <Hero />
       <main>
-        <Reface />
-        <SkinFast />
-        <MoreProjects />
-        <Skills />
         <Education />
+        <section id="projects" aria-labelledby="projects-title">
+          <div className="section wrap">
+            <h2 id="projects-title">Projects</h2>
+          </div>
+          <Reface />
+          <SkinFast />
+          <MoreProjects />
+        </section>
+        <Skills />
       </main>
       <Contact />
     </>

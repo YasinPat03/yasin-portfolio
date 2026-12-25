@@ -5,9 +5,9 @@ import { skinfast } from "@/content/skinfast";
 
 export function SkinFast() {
   return (
-    <section id="skinfast" className="section wrap">
+    <section id="skinfast" className="project project-next wrap">
       <div className="title-row">
-        <h2>{skinfast.title}</h2>
+        <h3 className="project-title">{skinfast.title}</h3>
         <p className="date">{skinfast.date}</p>
       </div>
       <p className="lede">{skinfast.intro}</p>
