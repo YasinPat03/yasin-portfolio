@@ -11,7 +11,7 @@ const plexSans = IBM_Plex_Sans({
   weight: ["400", "500", "600"],
 });
 
-const siteUrl = "https://yasinpatel.dev";
+const siteUrl = "https://www.yasinpatel.com";
 
 const title = "Yasin Patel, computer science student in Montréal";
 const description =

@@ -10,7 +10,7 @@ export const education: Education[] = [
     school: "Université de Montréal",
     location: "Montréal, QC",
     degree: "Bachelor of Arts and Science in Computer Science",
-    dateRange: "Sept. 2024 to May 2027",
+    dateRange: "Sept. 2024 to Dec. 2027",
   },
   {
     school: "Vanier College",
