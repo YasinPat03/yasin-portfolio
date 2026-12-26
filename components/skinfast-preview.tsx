@@ -24,7 +24,7 @@ export function SkinfastPreview({ poster, video }: SkinfastPreviewProps) {
     >
       <Image
         src={poster}
-        alt="SkinFast’s home page: a search bar for skins over a purple marbled background"
+        alt="SkinFast’s home page: a search bar above lists of the best trade ups, skins below their usual price and skins that are rising"
         fill
         sizes="(min-width: 1160px) 1096px, 100vw"
       />

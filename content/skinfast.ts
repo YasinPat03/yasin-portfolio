@@ -3,30 +3,30 @@ export const skinfast = {
   date: "May 2026",
   githubUrl: "https://github.com/YasinPat03/SkinFast",
   liveUrl: "https://skinfast.app",
-  poster: "/skinfast/poster-dec-2026.png",
-  video: "/skinfast/demo-dec-2026.mp4",
+  poster: "/skinfast/poster-dec-2026-v2.png",
+  video: "/skinfast/demo-dec-2026-v2.mp4",
   intro:
-    "Live prices for Counter-Strike 2 skins, and a calculator that finds the cheapest way to trade up to the one you want.",
+    "Prices and price history for Counter-Strike 2 skins, and a calculator that finds the trade ups worth making.",
   stack: [
     "Next.js",
     "TypeScript",
     "React",
     "Tailwind CSS",
     "Node.js",
-    "SQLite",
+    "PostgreSQL",
   ],
   details: [
     {
-      title: "Reading the whole market",
-      body: "A scraper goes through all 21,000+ items on the Steam Community Market in about 15 minutes. It spaces out its requests, backs off when Steam pushes back, and picks up where it left off.",
+      title: "Keeping up with the market",
+      body: "A scraper works through more than 2,000 skins on the Steam Community Market about twice a day, and slows down when Steam pushes back. Every listing it reads also brings the past sales behind the price charts.",
     },
     {
-      title: "Prices that load instantly",
-      body: "You see the saved price straight away while a fresh one loads in the background. A full refresh runs every four to six hours.",
+      title: "What you actually keep",
+      body: "Steam takes about 13% of a sale, so trade ups and cases are worked out after fees. If a cost is still an estimate, the site says so.",
     },
     {
-      title: "Working out the trade",
-      body: "For the skin you want, the optimizer tries combinations of inputs across collections, models the odds of each, and ranks them by cost per attempt and expected value.",
+      title: "Finding the trade",
+      body: "The search mixes skins from any number of collections and lists the contracts that make money on average. Open one in the builder, change the skins, and the odds and result update as you go.",
     },
   ],
 } as const;
